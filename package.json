@@ -1,0 +1,32 @@
+{
+  "name": "jarvis-the-helper",
+  "version": "1.0.0",
+  "description": "Home Helper App for various daily house chores",
+  "scripts": {
+    "test": "BASE_URL=http://localhost:8787 playwright test",
+    "dev": "node scripts/dev-vars.js && wrangler d1 migrations apply DB --local && wrangler dev --port 8787",
+    "deploy": "node scripts/deploy.js",
+    "test:live": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HashimsGitHub/JARVIS-the-Helper.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/HashimsGitHub/JARVIS-the-Helper/issues"
+  },
+  "homepage": "https://github.com/HashimsGitHub/JARVIS-the-Helper#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "wrangler": "^4.177.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17566b">
+  <meta name="description" content="JARVIS the Helper: groceries, appointments, tasks and medicines in one place.">
+  <title>JARVIS the Helper</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="JARVIS">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1 id="title">JARVIS the Helper</h1>
+      <a id="account-link" href="#/account" hidden>Account</a>
+    </header>
+    <p id="offline" role="status" hidden></p>
+    <main id="main"><div id="view"></div></main>
+    <div id="actions"></div>
+    <nav id="nav" aria-label="Main" hidden></nav>
+  </div>
+  <noscript>JARVIS the Helper needs JavaScript.</noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
